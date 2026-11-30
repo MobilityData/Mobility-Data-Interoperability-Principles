@@ -130,6 +130,7 @@ nav:
           - Management: policies/management.md
           - Openness + Transparency: policies/openness-transparency.md
     - Glossary: definitions.md
+    - Contact: contact.md
 
 not_in_nav: |
   specifications/*

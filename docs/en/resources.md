@@ -4,6 +4,7 @@ The coauthor coalition is engaged in the ongoing development of resources to hel
 
 - [General Overview Presentation](https://docs.google.com/presentation/d/11KmueOip2Bvzt-J1h9VOPdsezVLReIm2CXtOnxg3npM/edit?usp=sharing)  
 - [MDIP overview one-pager](https://drive.google.com/file/d/1z9RQ_a8LHzZKItV0MVdkgSKNd8N_KIo5/view?usp=sharing)  
+- [Specification registry](specifications/index.md)  
 
 ### Media Blurb
 
