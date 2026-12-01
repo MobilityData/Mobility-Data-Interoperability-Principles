@@ -7,7 +7,7 @@ site_dir: ../../generated/    # Where to put the English HTML files
 # edit_uri: edit/main/docs
 
 theme:
-  name: material
+  name: materialx
   language: en
   custom_dir: ../../overrides/
   features:
@@ -15,19 +15,19 @@ theme:
     - navigation.tabs
     - navigation.tabs.sticky
     - toc.integrate
+    - content.action.agents
   palette:
     primary: custom
   logo: assets/images/logo.png
   favicon: assets/images/favicon.png
+  topbar_style: primary
 
 hooks:
   - ../../hooks/specifications.py
   - ../../hooks/asset_versions.py
 
 plugins:
-  - search:
-      lang: 
-        - en
+  - search
   - awesome-pages
   - privacy:
       links_attr_map:
@@ -60,10 +60,6 @@ extra:
       link: https://www.linkedin.com/company/mobilitydata
     - icon: fontawesome/brands/slack
       link: https://share.mobilitydata.org/slack
-  # alternate:
-  #   - name: English
-  #     link: /
-  #     lang: en
 
 extra_javascript:
   - https://unpkg.com/mermaid@8.5.0/dist/mermaid.min.js
