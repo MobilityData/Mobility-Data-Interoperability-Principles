@@ -7,9 +7,10 @@ clean:
 	rm -rf generated/
 
 setup:
+	pip3 install --upgrade pip && \
 	pip3 install --force-reinstall -r requirements.txt && \
 	pip3 install --upgrade --force-reinstall properdocs && \
-	pip3 install --upgrade --force-reinstall mkdocs-material
+	pip3 install --upgrade --force-reinstall mkdocs-materialx
 
 # --watch: ProperDocs only watches docs/ and the config by itself, so the
 # specification registry's sources (hooks/, scripts/, data/) have to be named. Note that ProperDocs caches

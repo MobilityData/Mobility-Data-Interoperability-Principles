@@ -42,6 +42,22 @@
    TYPOGRAPHY
    ============================================== */
 
+/* relaxed kerning for MaterialX */
+.md-typeset,
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  letter-spacing: 0.01em;
+}
+
+.md-typeset code,
+.md-typeset pre {
+  letter-spacing: 0;
+}
+
 /* Headings */
 h1, h2, h3, h4 {
   font-family: "Raleway", sans-serif;
@@ -50,6 +66,7 @@ h1, h2, h3, h4 {
 .md-typeset h1 {
   font-size: 48.83px;
   font-weight: 500;
+  color: #000;
 }
 
 h2 {
@@ -98,6 +115,7 @@ a {
 /* Footer Background and Text */
 .md-footer {
   color: var(--white) !important;
+  background-color: hsla(0, 0%, 0%, 0.87) !important;
 }
 
 /* Footer Links and Navigation */
@@ -120,6 +138,7 @@ a {
 /* Footer Meta Content */
 .md-footer-meta {
   color: var(--white) !important;
+  background-color: hsla(0, 0%, 0%, 0.32) !important;
 }
 
 /* All Footer Links */
