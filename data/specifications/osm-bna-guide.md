@@ -1,7 +1,7 @@
 ---
 short_name: OSM BNA Guide
 full_name: OpenStreetMap Editing Guide for the Bicycle Network Analysis
-homepage_url: https://docs.google.com/document/d/11q2PzR5r8BYafKYmJypqElxPC6ddYXRUPNFsv3jHw-A/edit
+homepage_url: https://peopleforbikes.cdn.prismic.io/peopleforbikes/aYTGc90YXLCxVdOC_MappingBicycleDatainOSM.pdf
 status: compliant
 modes: [bicycle, pedestrian_accessibility]
 maintainers: [peopleforbikes]
