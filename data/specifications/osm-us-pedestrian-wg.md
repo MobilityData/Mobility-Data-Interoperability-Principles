@@ -1,17 +1,17 @@
 ---
-short_name: OSM US Ped WG
+short_name: OSM US PWG
 full_name: OpenStreetMap US Pedestrian Working Group
-homepage_url: https://openstreetmap.us/news/2024/02/pedestrian-working-group/
+homepage_url: https://wiki.openstreetmap.org/wiki/Foundation/Local_Chapters/United_States/Pedestrian_Working_Group
 status: compliant
 modes: [pedestrian_accessibility]
 maintainers: [osm-us]
 licences:
 - id: CC-BY-SA-2.0
-first_release_year: 2024
+first_release_year: 2025
 adoption:
   lifecycle: pre_adoption
   tier: none
-  confirmed_by_maintainer: false
+  confirmed_by_maintainer: true
 principles:
   cost_restriction_free:
     verdict: compliant
