@@ -12,7 +12,10 @@ first_release_year: 2020
 adoption:
   lifecycle: active
   tier: hundred_plus
-  confirmed_by_maintainer: false
+  data_producers_count: 34
+  adopters_count_updated: 2026-12-15
+  data_producers_registry_url: https://www.ondc.org/pages/network-participants.html
+  confirmed_by_maintainer: true
 principles:
   cost_restriction_free:
     verdict: partially_compliant
