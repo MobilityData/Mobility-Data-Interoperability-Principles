@@ -1,7 +1,7 @@
 ---
 short_name: Beckn Protocol (Mobility)
 homepage_url: https://github.com/beckn/mobility
-status: partially_compliant
+status: compliant
 modes: [taxi_ridehail, bikeshare, shared_scooter, carsharing, microtransit_drt, public_transport]
 maintainers:
   - nfh
@@ -15,9 +15,9 @@ adoption:
   confirmed_by_maintainer: false
 principles:
   cost_restriction_free:
-    verdict: partially_compliant
-    rationale: Free to obtain and read, but released under CC BY-NC-SA 4.0 since v1.0.0; the non-commercial clause limits use.
-    evidence_url: https://github.com/beckn/protocol-specifications-v2?tab=License-1-ov-file
+    verdict: compliant
+    rationale: The GitHub repository is released under CC BY-NC-SA 4.0 license. However, many private companies use Beckn for commercial use cases through ONDC implementation.
+    evidence_url: https://www.ondc.org/pages/network-participants.html
   publicly_documented:
     verdict: compliant
     rationale: Core and mobility specifications fully published in public GitHub repositories.
