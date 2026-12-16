@@ -12,6 +12,9 @@ first_release_year: 2002
 adoption:
   lifecycle: active
   tier: hundred_plus
+  data_producers_count: 706
+  adopters_count_updated: '2026-12-16'
+  data_producers_registry_url: https://www.eticket-deutschland.de/en/about-us/
   confirmed_by_maintainer: true
 principles:
   cost_restriction_free:
@@ -32,10 +35,10 @@ principles:
     evidence_url: https://www.eticket-deutschland.de/en/eticket/vdv-ka-and-eticore/
   open_governance:
     verdict: not_compliant
-    rationale: Restricted. Governance is tied to German transport association participation and paid manufacturer tiers. Access to development groups and voting influence requires formal membership and contractual accession.
-    evidence_url: https://www.eticket-deutschland.de/en/eticket/vdv-ka-and-eticore/
+    rationale: Restricted. Participating transit companies and associations vote on change requests and the evolution of the standard at an annual participants' assembly, with votes weighted by usage. However, participation requires signing a participation contract, manufacturers take part through paid tiers, and access to development groups requires formal membership and contractual accession.
+    evidence_url: https://www.eticket-deutschland.de/wissen/was-macht-die-teilnehmerversammlung-von-eticket-deutschland
 ---
 
 # Description
 
-National, vendor-neutral data and interface standard for electronic ticketing and electronic fare management (EFM) in German public transport, covering smart cards, 2D barcodes, mobile NFC ticketing, and background processing systems. According to the maintainer, it is used by around 800 transit companies in Germany. VDV-KA is being succeeded by ((( etiCORE (KA 3.0.0).
+National, vendor-neutral data and interface standard for electronic ticketing and electronic fare management (EFM) in German public transport, covering smart cards, 2D barcodes, mobile NFC ticketing, and background processing systems. More than 700 transit companies and associations participate in ((( eTicket Deutschland. VDV-KA is being succeeded by ((( etiCORE (KA 3.0.0).
