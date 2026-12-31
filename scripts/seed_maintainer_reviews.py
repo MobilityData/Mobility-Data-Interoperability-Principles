@@ -74,7 +74,6 @@ SHEET_IDS = {
     "OpenStreetMap (OSM) Pedestrian": "osm",
     "OSM BNA Guide": "osm-bna-guide",
     "OpenSidewalks Exchange": "opensidewalks",
-    "Connect-OS": "connect-os",
     "OSM US Ped WG": "osm-us-pedestrian-wg",
     "GATIS": "gatis",
     "IMDF": "imdf",
